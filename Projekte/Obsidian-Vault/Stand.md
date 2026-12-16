@@ -9,12 +9,13 @@ Gemeinsame private Notizbasis von Gitta und Marita, inklusive Projektstände.
 Privates GitHub-Repo `birgittabartosik-source/obsidian-privat`.
 Auf Claudette unter `C:\Users\birgi\obsidian-privat` (bewusst nicht in OneDrive oder SynologyDrive).
 
+Obsidian Git läuft auf Claudette (getestet 16.12.): Auto commit-and-sync, Pull on startup, Auto pull alle 10 Minuten.
+
 ## Offen
-Obsidian Git auf Claudette einrichten.
 Claudine nachziehen.
 Android-Handy anbinden (z. B. GitSync).
 Backup aufs NAS.
 Tagebuch: noch unentschieden.
 
 ## Nächster Schritt
-Plugin Obsidian Git auf Claudette installieren.
+Claudine nachziehen (Obsidian installieren, Repo klonen, Plugin Git einrichten).
